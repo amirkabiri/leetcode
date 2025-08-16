@@ -1,0 +1,12 @@
+{
+  "name": "leetcode",
+  "version": "1.0.0",
+  "description": "",
+  "main": "path-sum.js",
+  "scripts": {
+    "dev": "nodemon -x \"clear && node two-sum-ii-input-array-is-sorted.js\""
+  },
+  "type": "module",
+  "author": "",
+  "license": "ISC"
+}
